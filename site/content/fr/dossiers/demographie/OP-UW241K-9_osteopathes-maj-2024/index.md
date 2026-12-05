@@ -222,6 +222,10 @@ locale et, pour les zones au ratio élévé, d'identifier des zones au potentiel
 il est important de le recouper avec d'autres indicateurs, comme le pouvoir d'achat local,
 l'offre de santé existante, les habitudes de la population, etc...
 
+Sur notre carte, la fiche de chaque commune traduit ce ratio en niveau de densité,
+de « très forte » à « faible ». Les seuils sont détaillés sur la page qui
+[explique le fonctionnement de la carte](https://www.osteopathes.pro/fr/cartographie/demographie-des-osteopathes#ratio-habitants-par-osteopathe).
+
 </div>
 <div class="p-4 mb-6 border-l-4 border-teal-400 bg-teal-50">
   <div class="flex">
@@ -746,6 +750,10 @@ la qualité et la précision de nos résultats** en augmentant les recoupes de
 données entre nos sources et celles disponibles publiquement ainsi
 qu'en affinant nos algorithmes de traitement des données.
 
+Le fonctionnement de la carte interactive (sources, ratio habitants par ostéopathe,
+rayon d'effet) est détaillé sur la page
+[comment fonctionne la carte des ostéopathes](https://www.osteopathes.pro/fr/cartographie/demographie-des-osteopathes).
+
 </div><!-- Close prose for nice layout -->
 
 <div class="flow-root max-w-xl mx-auto mt-8 mb-8 font-readable">
@@ -914,6 +922,8 @@ qu'en affinant nos algorithmes de traitement des données.
 Nous vous renvoyons à la section
 ["Comment expliquer une telle différence entre vos chiffres et le registre ADELI ?"
 dédiée à cette question sur la démographie 2023]({{< ref "/dossiers/demographie/OP-UFWVPK-4_osteopathes-maj-2023" >}}#comment-expliquer-une-telle-diff%C3%A9rence-entre-ces-chiffres-et-le-registre-abbr-titleautomatisation-des-listesadeliabbr-).
+Depuis la bascule vers le RPPS, notre méthode de recensement est résumée sur la
+[page méthodologie de la carte](https://www.osteopathes.pro/fr/cartographie/demographie-des-osteopathes#recensement-des-osteopathes).
 
 ### Quelles sont vos sources de données&nbsp;?
 Nos principales sources de données externes sont:
