@@ -19,3 +19,8 @@ les données économiques et notre méthode. Les éditions précédentes restent
 disponibles ci-dessous pour suivre l’évolution de la profession.
 
 <!--more-->
+
+Pour explorer ces données commune par commune, utilisez notre
+[carte interactive des ostéopathes](https://www.osteopathes.pro/fr/cartographie).
+Son fonctionnement et notre méthode de recensement sont détaillés sur la page
+[comment fonctionne la carte des ostéopathes](https://www.osteopathes.pro/fr/cartographie/demographie-des-osteopathes).
